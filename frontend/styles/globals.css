@@ -1,0 +1,13 @@
+/* global styles */ 
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html, body {
+  height: 100%;
+  background-color: #f7f9fc;
+}
+
+* {
+  font-family: "Inter", sans-serif;
+}
